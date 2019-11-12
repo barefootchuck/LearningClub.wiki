@@ -1,3 +1,9 @@
+### tutorial
+
+create a tutorial for excel
+* find out what screen capture software youtubers use
+* make shortcuts key show automatically in the middle of screen when used
+
 ### review
 
 need to find a way to review the ideas and other good stuff I've been learning. 
