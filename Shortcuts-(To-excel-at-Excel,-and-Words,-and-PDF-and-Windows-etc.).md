@@ -1,0 +1,23 @@
+## **Navigation**
+
+Control + Left/Right/Up/Down Arrow keys
+* skip words. Perfect for editing an existing paragraph with only needing to change a select few words. 
+* skip cells. Go to the next non-blank cell. 
+
+
+## **Working the Formulas**
+
+F2
+* Excel: Activate a cell for Editing mode.
+* Windows: edit the name of a file/folder. aka the rename function. 
+
+
+Control + d = pull down 
+([see demonstration](https://www.youtube.com/watch?v=SM_yE6xRkKU))
+* better than dragging with mouse and reduce chance of clicking on the wrong cell.
+* better than double clicking on edges of cells, because double clicking might be stopped at the next non-blank cell without one seeing it happening. control + d moves the eyes to check non-blank cells met on the way.
+
+## PDF
+
+Home/End does not move pages? 
+* When cursor is placed on a sentence of an OCRed (optical character recognized) PDF. 
