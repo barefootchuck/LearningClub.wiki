@@ -1,3 +1,5 @@
+Organization and Note taking and what not to take and what not to organize
+
 ## Thoughts
 
 **TLDR; instead of becoming more organized, try to have more clarity in thoughts.**
