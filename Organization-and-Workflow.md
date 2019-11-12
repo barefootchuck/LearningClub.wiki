@@ -1,5 +1,13 @@
 Organization and Note taking and what not to take and what not to organize
 
+## tracking
+
+The current method is to give any new project/ideas an ID and a short description on the creator log. This stifles the creation of little ideas and it's very "helpful" in creating a litter of unfinished products. 
+
+Should change the tracking mentality - only track those that I feel like are taking shape, and is able to come up with a proper name, and something I want to finish. 
+
+The log should treat those products differently. If it's not ready for more time commitment, then there will not be a project ID.
+
 ## Workflow
 
 The newly implemented 15-30 min per project is pretty efficient, especially in an environment where multiple people need to work on one project. I can request items faster and I won't just sit on it for an eternity. 
