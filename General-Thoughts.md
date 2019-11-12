@@ -1,3 +1,6 @@
+10.19.19 On Learning
+
+
 9.16.19 (10.16 edit)
 
 Getting one thing done with 100% satisfactory is nothing to brag about comparing to getting ten things done with 80% satisfactory.
