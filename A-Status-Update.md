@@ -1,3 +1,7 @@
+### review
+
+need to find a way to review the ideas and other good stuff I've been learning. 
+
 ### creating an Assignment spreadsheet 
 
 * need an easy project name in place of the "Clients" (see [here](http://writing.umn.edu/sws/assets/pdf/quicktips/titles.pdf)for an exercise of coming up with titles)
