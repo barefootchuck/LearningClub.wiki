@@ -1,6 +1,8 @@
 ### creating an Assignment spreadsheet 
 
 * need an easy project name in place of the "Clients" (see [here](http://writing.umn.edu/sws/assets/pdf/quicktips/titles.pdf)for an exercise of coming up with titles)
+* how to measure success?
+* treat hobby as a job, that's the way. 
 
 ### vid capture for tutorial
 
