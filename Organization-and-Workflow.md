@@ -2,7 +2,7 @@ Organization and Note taking and what not to take and what not to organize
 
 ## Workflow
 
-The newly implemented 15-30 min per project is pretty efficient, especially in an environment where multiple people need to work on one project. 
+The newly implemented 15-30 min per project is pretty efficient, especially in an environment where multiple people need to work on one project. I can request items faster and I won't just sit on it for an eternity. 
 
 
 ## Thoughts
