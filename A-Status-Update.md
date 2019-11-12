@@ -5,6 +5,7 @@ create a tutorial for excel
 * make shortcuts key show automatically in the middle of screen when used
 * not possible to share the large vid file, so make a series of screen caps, say 600 with each at 200 kb so its 120,000 kb or 120 mb
 * end or beginning of vid is the formulas used and weird stuff to look out for. 
+* pic format makes it easier to update and selective viewing. 
 
 ### review
 
