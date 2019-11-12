@@ -23,3 +23,7 @@ Control + d = pull down
 
 Home/End does not move pages? 
 * When cursor is placed on a sentence of an OCRed (optical character recognized) PDF. 
+
+search # in a pdf to catch error due to margin
+
+search 2017 in a file that needs to say 2018
