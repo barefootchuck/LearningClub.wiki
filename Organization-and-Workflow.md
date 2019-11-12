@@ -6,17 +6,11 @@ The newly implemented 15-30 min per project is pretty efficient, especially in a
 
 ### break time studying/playing
 
-* eating at 11 am, small lunch. Go home at 4 for dinner. 
-* walking on treadmill and reading/studying cards. 10 mins for each morning, before noon, afternoon, after work = 40 min about 2 miles
-* lunch is disrupting so maybe just play some honkai relax a bit. read some news or jokes etc. 
+* eating at 11 am, small lunch. Go home at 3 and back to work 6-8, or 6-7 and make up hour on Saturday (or do more hos on Sat to have flexible hours to spend)
+* walking on treadmill and reading/studying cards, play games, wear the headset. 
+* lunch is now less disrupting with Peltor muffler.
 * feeling more energetic for lunch? maybe something like copying words or passage from books, or practice handwriting. 
-
-
-BRAINSTORMING
-
-* work area too small and unable to focus
-* eat out is $$$ 
-* eat at desk, unable to focus, might get interrupted
+* 11-11-19 update, despite the stressful situations, I've been getting more steps.
 
 ## Thoughts
 
