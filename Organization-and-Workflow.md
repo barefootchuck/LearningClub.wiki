@@ -1,5 +1,10 @@
 Organization and Note taking and what not to take and what not to organize
 
+## Workflow
+
+The newly implemented 15-30 min per project is pretty efficient, especially in an environment where multiple people need to work on one project. 
+
+
 ## Thoughts
 
 **TLDR; instead of becoming more organized, try to have more clarity in thoughts.**
