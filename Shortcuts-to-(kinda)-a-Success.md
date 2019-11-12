@@ -27,3 +27,6 @@ Home/End does not move pages?
 search # in a pdf to catch error due to margin
 
 search 2017 in a file that needs to say 2018
+
+10.28
+jpdfbookmarks can help bookmarking stuff super easy. especially when page nunbers are known. and instead of showing it in the conf room , i can share my screens with everyone at their desk. 
