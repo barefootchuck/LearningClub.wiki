@@ -1,10 +1,10 @@
-### quick guide
+### creating an Assignment spreadsheet 
 
-* vid capture with potplayer ctrl c and alt c to stop?
-
+* need an easy project name in place of the "Clients" (see [here](http://writing.umn.edu/sws/assets/pdf/quicktips/titles.pdf)for an exercise of coming up with titles)
 
 ### vid capture for tutorial
 
+* vid capture with potplayer ctrl c and alt c to stop?
 
 ### mother's learning process
 10.29
