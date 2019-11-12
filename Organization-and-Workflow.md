@@ -4,6 +4,19 @@ Organization and Note taking and what not to take and what not to organize
 
 The newly implemented 15-30 min per project is pretty efficient, especially in an environment where multiple people need to work on one project. I can request items faster and I won't just sit on it for an eternity. 
 
+### break time studying/playing
+
+* eating at 11 am, small lunch. Go home at 4 for dinner. 
+* walking on treadmill and reading/studying cards. 10 mins for each morning, before noon, afternoon, after work = 40 min about 2 miles
+* lunch is disrupting so maybe just play some honkai relax a bit. read some news or jokes etc. 
+* feeling more energetic for lunch? maybe something like copying words or passage from books, or practice handwriting. 
+
+
+BRAINSTORMING
+
+* work area too small and unable to focus
+* eat out is $$$ 
+* eat at desk, unable to focus, might get interrupted
 
 ## Thoughts
 
