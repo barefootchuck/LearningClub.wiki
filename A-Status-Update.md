@@ -1,5 +1,8 @@
+### re-organize folders
 
-
+Two purposes
+* for storage - easy access, easy recording
+* for currently working on - easy recording but also open to changes. 
 
 ### review
 
