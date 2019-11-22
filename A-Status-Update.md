@@ -1,12 +1,4 @@
-### tutorial
 
-NOT creating a tutorial
-* if someone is motivated enough to pay attention and watch a video, well, then they should have already learned by now because those vids have been made. 
-
-create a tutorial for excel
-* vid cap or excessive display of short cuts is overwhelming.
-* make logical connection and separate them in reasonable steps make it easier to digest. 
-* add together pics to make one long pic so it doesnt get confusing with other opened windows
 
 
 ### review
@@ -19,9 +11,6 @@ need to find a way to review the ideas and other good stuff I've been learning.
 * how to measure success?
 * treat hobby as a job, that's the way. 
 
-### vid capture for tutorial
-
-* vid capture with potplayer ctrl c and alt c to stop?
 
 ### mother's learning process
 10.29
@@ -30,3 +19,16 @@ she is more motivated if she can visualize that satisfying results, hence she li
 
 one way to link the current residence, workdlow into a coherrent picture, is to create a 看图说话, essebtially pairing all the faces of the residence with the places of residence, plus the task (images) and all key flows expressed in pics.
 when new order comes in, she kust areange the pictures and put in the nesesarru pic. like dragging the pic or whatever. 
+
+
+### tutorial
+
+NOT creating a tutorial
+* if someone is motivated enough to pay attention and watch a video, well, then they should have already learned by now because those vids have been made. 
+
+create a tutorial for excel and certain work flow process
+* vid capture with potplayer ctrl c and alt c to stop?
+* vid cap or excessive display of short cuts is overwhelming.
+* make logical connection and separate them in reasonable steps make it easier to digest. 
+* add together pics to make one long pic so it doesnt get confusing with other opened windows
+
