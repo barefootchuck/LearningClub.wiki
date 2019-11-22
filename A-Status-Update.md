@@ -1,9 +1,13 @@
 ### tutorial
 
+NOT creating a tutorial
+* if someone is motivated enough to pay attention and watch a video, well, then they should have already learned by now because those vids have been made. 
+
 create a tutorial for excel
 * vid cap or excessive display of short cuts is overwhelming.
 * make logical connection and separate them in reasonable steps make it easier to digest. 
 * add together pics to make one long pic so it doesnt get confusing with other opened windows
+
 
 ### review
 
