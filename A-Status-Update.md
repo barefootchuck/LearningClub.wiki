@@ -4,6 +4,10 @@ Two purposes
 * for storage - easy access, easy recording
 * for currently working on - easy recording but also open to changes. 
 
+What has worked?
+* the watching NOW folder has really worked. I just go down the list to finish my backlog. 
+* the readingNOW folder does NOT work. it's just a crap load of books that I don't even know where to start. 
+
 ### review
 
 need to find a way to review the ideas and other good stuff I've been learning. 
