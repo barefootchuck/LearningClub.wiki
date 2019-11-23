@@ -1,5 +1,7 @@
 ### re-organize folders
 
+i can keep what file strucutr I had, but use shortcut to create a mock structure to see if i like it or maybe keep both. the static would be like a traditional lobrary, and the shortcuts would be organic and can be moved around.
+
 Two purposes
 * for storage - easy access, easy recording
 * for currently working on - easy recording but also open to changes. 
