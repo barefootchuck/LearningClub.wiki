@@ -3,6 +3,7 @@
 Two purposes
 * for storage - easy access, easy recording
 * for currently working on - easy recording but also open to changes. 
+* i want to know exatvly where things are, like finding whst i need with ease even with my eyes closed
 
 What has worked?
 * the watching NOW folder has really worked. I just go down the list to finish my backlog. 
