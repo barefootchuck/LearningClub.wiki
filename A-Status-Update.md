@@ -1,3 +1,11 @@
+### re-prganize drives
+
+* next is centralize files to one place. 
+* set up local share network with 4tb portable (make aure format it to ntfs) and asus router
+* while files are centralized, it doesnt need to be on one drive. 
+* replacing elements (to be used as cold back up off aite along with star drive) with 4 tb portable.
+* with one shared 4 tb, lap top then runs 8T, main runs shared plus my book and additional portable together 16T. lol but overkill
+
 ### re-organize folders
 
 i can keep what file strucutr I had, but use shortcut to create a mock structure to see if i like it or maybe keep both. the static would be like a traditional lobrary, and the shortcuts would be organic and can be moved around.
