@@ -4,7 +4,8 @@
 * set up local share network with 4tb portable (make aure format it to ntfs) and asus router
 * while files are centralized, it doesnt need to be on one drive. 
 * replacing elements (to be used as cold back up off aite along with star drive) with 4 tb portable.
-* with one shared 4 tb, lap top then runs 8T, main runs shared plus my book and additional portable together 16T. lol bit overkill
+* with one shared 4 tb, lap top then runs 8T, main runs shared plus my book and additional portable, additonal ssd, original 1T, together 18T. lol bit overkill
+* so far all my files togethwr about 7 Tb. 
 
 ### re-organize folders
 
