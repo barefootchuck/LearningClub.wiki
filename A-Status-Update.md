@@ -6,6 +6,7 @@
 * replacing elements (to be used as cold back up off aite along with star drive) with 4 tb portable.
 * with one shared 4 tb, lap top then runs 8T, main runs shared plus my book and additional portable, additonal ssd, original 1T, together 18T. lol bit overkill
 * so far all my files togethwr about 7 Tb. 
+* lap top can upload shit to google photos. 
 
 ### re-organize folders
 
