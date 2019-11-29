@@ -1,6 +1,6 @@
 ### re-prganize drives
 
-* next is centralize files to one place. 
+* centralize all files -> DO NOT DELETE ANY FILES -> start back up strategy. 
 * set up local share network with 4tb portable (make aure format it to ntfs) and asus router
 * while files are centralized, it doesnt need to be on one drive. 
 * replacing elements (to be used as cold back up off aite along with star drive) with 4 tb portable.
